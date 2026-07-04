@@ -4,7 +4,7 @@ public class VarSlidingWindow {
     
     public static void main(String[] args) {
         int[] arr={1,4,4};
-        int target=1;
+        int target=5;
         int maxlen=Integer.MIN_VALUE;
         int numidx=0;
         int sum=0;
